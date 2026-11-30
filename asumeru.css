@@ -57,3 +57,13 @@
 .slp{max-width:520px;margin:0 auto;padding-bottom:0;text-align:center}
 .slp img{max-width:100%}
 #slp-form{display:block}
+/* 小さい文字を大きく・濃く */
+.slp .s{font-size:19px}
+.slp .box p,.slp .box p.s{font-size:19px}
+.slp .box p[style*="13px"]{font-size:16px!important}
+.slp .prof2 .t{font-size:18.5px}
+.slp .prof2 .role{font-size:18px}
+.slp .prof2 .book{font-size:16px}
+.slp .prof2 .book b{font-size:18px}
+.slp .uv .note{font-size:15px}
+.slp .s,.slp .box p,.slp .box p.s,.slp .prof2 .t,.slp .prof2 .book,.slp .uv .note{font-weight:600;color:#4a2a22}
