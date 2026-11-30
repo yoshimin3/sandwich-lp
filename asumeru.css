@@ -1,0 +1,59 @@
+@charset "UTF-8";
+.slp{--ink:#4a2a22;--maroon:#6b1a28;--green:#4f9a3a;--dgreen:#2f6d22;--lgreen:#eaf5df;--cream:#fffaf0;--coral:#f0583f}
+.slp *{box-sizing:border-box}
+.slp{margin:0;background:#efe9df;color:var(--ink);font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:17px;line-height:1.9}
+.slp{max-width:520px;margin:0 auto;background:var(--cream);padding-bottom:110px}
+.slp img.top{display:block;width:100%}
+.slp section{padding:40px 20px;text-align:center}
+.slp section.alt{background:var(--lgreen)}
+.slp h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:28px;line-height:1.5;color:var(--maroon);margin:0 0 26px;font-weight:800;letter-spacing:.04em}
+.slp h2:after{content:"";display:block;width:48px;height:4px;margin:12px auto 0;background:var(--green);border-radius:2px}
+.slp p{margin:0 0 18px}
+.slp .s{font-size:16px;color:#6e5a52}
+.slp .m{font-size:21px;font-weight:700;line-height:1.7;color:var(--maroon)}
+.slp .big{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:26px;font-weight:800;color:var(--maroon);line-height:1.6}
+.slp .xl{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:34px;font-weight:900;color:var(--maroon);line-height:1.5;display:block}
+.slp .k{color:var(--coral)}
+.slp .hl{background:linear-gradient(transparent 60%,#ffe27a 60%);font-weight:800}
+.slp .ib{display:inline-block}
+.slp .cards{list-style:none;padding:0;margin:0 0 22px}
+.slp .cards li{position:relative;background:#fff;border-radius:14px;padding:14px 14px 14px 52px;margin-bottom:10px;text-align:left;font-size:19px;font-weight:700;line-height:1.5;text-wrap:balance;box-shadow:0 2px 10px rgba(79,154,58,.15)}
+.slp .cards li:before{content:"✔";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;line-height:28px;border-radius:50%;background:var(--green);color:#fff;font-size:16px;text-align:center}
+.slp .benefit{background:#fff;border:3px solid var(--green);border-radius:20px;overflow:hidden;margin:0 0 22px;box-shadow:0 6px 20px rgba(79,154,58,.18)}
+.slp .benefit .bh{margin:0;background:var(--coral);color:#fff;font-size:22px;font-weight:800;padding:12px 10px;letter-spacing:.04em}
+.slp .benefit .bl{margin:0;padding:12px 14px;text-align:left;font-size:23px;font-weight:700;line-height:1.5;border-top:1px dashed #cfe6bf}
+.slp .benefit .bh+.bl{border-top:0}
+.slp .voice{background:#fff;border:3px solid var(--green);border-radius:16px;padding:16px 18px;margin:16px 0;text-align:left}
+.slp .voice p{text-wrap:balance;margin:0 0 10px;font-size:18px;font-weight:700;line-height:1.7}
+.slp .voice p:last-child{margin:0}
+.slp .box{background:#fff;border:4px solid var(--green);border-radius:20px;padding:22px 16px;margin:0 0 6px;text-align:left}
+.slp .box .date{letter-spacing:.02em;font-family:"Hiragino Sans","Noto Sans JP",sans-serif;font-size:42px;font-weight:600;color:var(--maroon);text-align:center;line-height:1.35}
+.slp .box .price{font-family:"Hiragino Sans","Noto Sans JP",sans-serif;text-align:center;font-size:44px;font-weight:600;color:var(--coral);line-height:1.2;margin:6px 0 2px}
+.slp .box .price small{font-size:16px;color:var(--ink);font-weight:700}
+.slp .box h3{margin:16px 0 4px;font-size:19px;color:var(--dgreen)}
+.slp .box p{font-size:17px;margin:0 0 6px}
+.slp .tag{font-family:"Hiragino Sans","Noto Sans JP",sans-serif;display:inline-block;background:var(--green);color:#fff;font-weight:600;border-radius:999px;padding:2px 20px;font-size:18px}
+.slp .btn{font-family:"Hiragino Sans","Noto Sans JP",sans-serif;display:block;background:var(--coral);color:#fff;text-decoration:none;font-weight:600;font-size:24px;text-align:center;padding:18px 10px;border-radius:999px;box-shadow:0 5px 0 #c93f2a;margin:20px auto 6px;max-width:420px}
+.slp .prof{text-align:left;font-size:15px;line-height:1.85}
+.slp .prof .c{text-align:center}
+.slp .prof .cat{font-size:20px;font-weight:800;color:var(--maroon);line-height:1.6;margin-bottom:6px}
+.slp .prof img{display:block;width:210px;height:270px;object-fit:cover;object-position:top;border-radius:18px;margin:0 auto 18px;box-shadow:0 6px 18px rgba(79,154,58,.25)}
+.slp .prof .name{text-align:center;font-size:32px;font-weight:900;color:var(--maroon);margin:4px 0 14px}
+.slp .prof2{text-align:left}
+.slp .prof2 .head{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+.slp .prof2 .head img{width:150px;height:200px;object-fit:cover;object-position:top;border-radius:16px;flex-shrink:0;box-shadow:0 6px 18px rgba(79,154,58,.25)}
+.slp .prof2 .role{font-size:16px;font-weight:700;color:var(--dgreen);line-height:1.6;margin:0 0 6px}
+.slp .prof2 .nm{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:26px;font-weight:900;color:var(--maroon);line-height:1.3;margin:0}
+.slp .prof2 .book{background:#f1f8ea;border-radius:12px;padding:12px 16px;margin-bottom:10px;font-size:14px;line-height:1.7}
+.slp .prof2 .book b{text-wrap:balance;display:block;color:var(--dgreen);font-size:16px}
+.slp .prof2 .t{font-size:16px;line-height:1.9;margin:16px 0 0}
+.slp .lesson{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 18px rgba(79,154,58,.2)}
+.slp h2.lh{font-size:clamp(21px,6.2vw,28px)}
+.slp h2 .sub{display:block;font-size:20px}
+.slp section.uv{background:#f6eddd;padding:0 0 28px}
+.slp .uv .vimg{display:block;width:100%;height:auto;margin:0 0 22px;-webkit-mask-image:linear-gradient(#000 96.5%,transparent);mask-image:linear-gradient(#000 96.5%,transparent)}
+.slp .uv .body{padding:0 20px}
+.slp .uv .note{font-size:12px;text-align:right;color:#6e5a52;margin:22px 0 0}
+.slp{max-width:520px;margin:0 auto;padding-bottom:0;text-align:center}
+.slp img{max-width:100%}
+#slp-form{display:block}
