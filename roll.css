@@ -1,0 +1,37 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@700;900&family=Noto+Serif+JP:wght@900&display=swap");
+.rl,.rl *{box-sizing:border-box}
+.rl{max-width:620px;margin:0 auto;background:#fff;color:#3d3d3d;font:700 21px/1.75 "Noto Sans JP",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.rl section{padding:42px 20px;text-align:center}
+.rl i{font-style:normal;display:inline-block}
+.rl p{margin:0 0 22px}
+.rl p:last-child{margin:0}
+.rl img{display:block;width:100%}
+.rl h2{font-family:"Noto Serif JP",serif;font-weight:900;font-size:35px;line-height:1.45;color:#1d5c46;margin:0 0 26px}
+.rl h2:after{content:"";display:block;width:70px;height:4px;background:#c2a05a;margin:14px auto 0}
+.rl .m{background:#eef9f5}
+.rl .c{background:#fbf6ea}
+.rl .g{color:#2e7a5c;font-size:27px;font-weight:900;line-height:1.55}
+.rl .y{background:linear-gradient(transparent 60%,#ffe27a 60%)}
+.rl ul{list-style:none;margin:0;padding:0;text-align:left}
+.rl li{background:#fff;border-radius:12px;padding:14px 14px 14px 50px;margin-bottom:12px;position:relative;line-height:1.5}
+.rl li:before{content:"✔";position:absolute;left:16px;color:#2e7a5c;font-size:24px}
+.rl .k{background:#123a4c;color:#f6e7c8}
+.rl .k h2{color:#f0d491}
+.rl .date{font:900 clamp(56px,16vw,84px)/1.2 "Noto Serif JP",serif}
+.rl .date small{font-size:.45em}
+.rl .time{font:900 clamp(34px,10vw,52px)/1.5 "Noto Serif JP",serif}
+.rl .free{font-size:46px;font-weight:900;color:#ffe27a;line-height:1.4}
+.rl .nm{font:900 34px/1.4 "Noto Serif JP",serif;color:#1d5c46}
+.rl h2{padding:0;border:0;background:none;letter-spacing:0}
+.rl .g{color:#2e7a5c}.rl .k p{color:#f6e7c8}
+.rl .rv{display:inline-block}
+form[name=asumeru_form]{max-width:620px;margin:0 auto;font:700 20px/1.6 "Noto Sans JP",sans-serif}
+form[name=asumeru_form] fieldset{border:0;margin:0;padding:0 16px 30px}
+form[name=asumeru_form] table,form[name=asumeru_form] tbody,form[name=asumeru_form] tr,form[name=asumeru_form] th,form[name=asumeru_form] td{display:block;width:auto!important;border:0!important;background:none!important;text-align:left;padding:0;font-size:20px}
+form[name=asumeru_form] th{margin-top:22px;color:#1d5c46}
+form[name=asumeru_form] input[type=text],form[name=asumeru_form] input[type=email]{width:100%!important;height:56px;font-size:20px;border:2px solid #9cc9b6;border-radius:10px;padding:0 12px;margin:4px 0 10px;box-sizing:border-box;background:#fff}
+form[name=asumeru_form] input[type=radio]{width:22px;height:22px;vertical-align:middle;margin-right:8px}
+form[name=asumeru_form] td label.inputText{border:0;background:none;font-size:20px}
+form[name=asumeru_form] .formBtn{display:block;width:100%;height:auto;background:#2e7a5c;color:#fff;font:900 28px/1.4 "Noto Sans JP",sans-serif;border:0;border-radius:99px;padding:14px;margin-top:24px;box-shadow:0 5px 0 #1d5c46;cursor:pointer}
+#formInputMsg{max-width:620px;margin:0 auto;padding:0 16px;font-size:17px;line-height:1.7}
