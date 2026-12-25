@@ -1,0 +1,23 @@
+@charset "UTF-8";
+.rl{max-width:640px;margin:0 auto;background:#fff;text-align:center;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;font-size:21px;line-height:1.75;color:#4a4a4a;box-sizing:border-box}
+.rl *{box-sizing:border-box}
+.rl img{display:block;width:100%;height:auto;margin:0;border-radius:12px}
+.rl section{padding:34px 12px 12px;border-bottom:5px dotted #a9d5c3}
+.rl section:last-child{border-bottom:0}
+.rl p{margin:0 0 24px;font-size:21px;line-height:1.75}
+.rl i{font-style:normal;display:inline-block}
+.rl b{color:#2e7a5c;font-weight:bold;font-size:26px;line-height:1.6}
+.rl b.l{font-size:38px;line-height:1.4}
+.rl b.h{border-bottom:3px solid #8cc4ac;padding-bottom:4px}
+.rl ul{display:inline-block;text-align:left;list-style:none;margin:0 0 24px;padding:0}
+.rl li{position:relative;list-style:none;margin:0 0 16px;padding:0 0 0 34px;font-size:21px;line-height:1.6}
+.rl li:before{content:"\2714";position:absolute;left:0;color:#2e7a5c}
+form[name=asumeru_form]{max-width:620px;margin:0 auto;font:700 20px/1.6 "Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif}
+form[name=asumeru_form] fieldset{border:0;margin:0;padding:0 16px 30px}
+form[name=asumeru_form] table,form[name=asumeru_form] tbody,form[name=asumeru_form] tr,form[name=asumeru_form] th,form[name=asumeru_form] td{display:block;width:auto!important;border:0!important;background:none!important;text-align:left;padding:0;font-size:20px}
+form[name=asumeru_form] th{margin-top:22px;color:#1d5c46}
+form[name=asumeru_form] input[type=text],form[name=asumeru_form] input[type=email]{width:100%!important;height:56px;font-size:20px;border:2px solid #9cc9b6;border-radius:10px;padding:0 12px;margin:4px 0 10px;box-sizing:border-box;background:#fff}
+form[name=asumeru_form] input[type=radio]{width:22px;height:22px;vertical-align:middle;margin-right:8px}
+form[name=asumeru_form] td label.inputText{border:0;background:none;font-size:20px}
+form[name=asumeru_form] .formBtn{display:block;width:100%;height:auto;background:#2e7a5c;color:#fff;font:900 28px/1.4 "Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;border:0;border-radius:99px;padding:14px;margin-top:24px;box-shadow:0 5px 0 #1d5c46;cursor:pointer}
+#formInputMsg{max-width:620px;margin:0 auto;padding:0 16px;font-size:17px;line-height:1.7}
